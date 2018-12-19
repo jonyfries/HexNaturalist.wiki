@@ -1,0 +1,1 @@
+The HexNaturalist main characters come from a culture with Victorian ideas of propriety, especially in regards to gender roles.
