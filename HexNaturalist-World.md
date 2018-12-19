@@ -1,0 +1,1 @@
+It is a fictional world with 19th century technology. There is at least one large continent that is not populated by humans which the playable characters will be exploring.
