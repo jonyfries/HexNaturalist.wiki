@@ -1,0 +1,1 @@
+There will be a female and a male character for the players to choose between. The male character will be the 'easy' difficulty and the female will be the 'hard' difficulty. The difference between the two will be how easily they can get funding and the ability to recruit people to work with them.
